@@ -1,0 +1,3 @@
+Untuk file CSV, karena project kami menggunakan file file gambar sehingga dapat mencapai 300mb, sedangkan batas maksimum dari e-learning hanya 100mb. jadi untuk file CSV dapat di download di Kaggle dibawah ini
+
+link Kaggle : https://www.kaggle.com/competitions/gan-getting-started/data?select=photo_jpg
